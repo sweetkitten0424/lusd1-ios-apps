@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://apple.com">
+<plist version="1.0">
+<dict>
+    <key>items</key>
+    <array>
+        <dict>
+            <key>assets</key>
+            <array>
+                <!-- Required: Direct HTTPS link to your .ipa file -->
+                <dict>
+                    <key>kind</key>
+                    <string>software-package</string>
+                    <key>url</key>
+                    <string>https://apps.lusd1.org/apps/ipas/Canvas-Parent-Signed.ipa</string>
+                </dict>
+                <!-- Optional: 57x57px PNG icon shown during download -->
+                <dict>
+                    <key>kind</key>
+                    <string>display-image</string>
+                    <key>url</key>
+                    <string>https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d5/ad/7d/d5ad7d3d-4856-3ffc-3e1a-73dcc941e489/Placeholder.mill/57x57Icon.ApSiOS01-75.png</string>
+                </dict>
+                <!-- Optional: 512x512px PNG icon shown in iTunes/installer -->
+                <dict>
+                    <key>kind</key>
+                    <string>full-size-image</string>
+                    <key>url</key>https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d5/ad/7d/d5ad7d3d-4856-3ffc-3e1a-73dcc941e489/Placeholder.mill/512x512Icon.ApSiOS01-75.png</string>
+                </dict>
+            </array>
+            <key>metadata</key>
+            <dict>
+                <!-- Must match CFBundleIdentifier in your app's Info.plist -->
+                <key>bundle-identifier</key>
+                <string>com.instructure.parentapp</string>
+                <!-- Must match CFBundleVersion in your app's Info.plist -->
+                <key>bundle-version</key>
+                <string>3.30.1</string>
+                <key>kind</key>
+                <string>software</string>
+                <!-- App name displayed in the installation prompt -->
+                <key>title</key>
+                <string>Canvas Parent</string>
+            </dict>
+        </dict>
+    </array>
+</dict>
+</plist>

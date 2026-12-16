@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://apple.com">
+<plist version="1.0">
+<dict>
+    <key>items</key>
+    <array>
+        <dict>
+            <key>assets</key>
+            <array>
+                <!-- Required: Direct HTTPS link to your .ipa file -->
+                <dict>
+                    <key>kind</key>
+                    <string>software-package</string>
+                    <key>url</key>
+                    <string>https://apps.lusd1.org/apps/ipas/Canvas-Teacher-Signed.ipa</string>
+                </dict>
+                <!-- Optional: 57x57px PNG icon shown during download -->
+                <dict>
+                    <key>kind</key>
+                    <string>display-image</string>
+                    <key>url</key>
+                    <string>https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/96/df/54/96df548f-62ae-c300-daad-083b51650616/Placeholder.mill/57x57Icon.ApSiOS01-75.png</string>
+                </dict>
+                <!-- Optional: 512x512px PNG icon shown in iTunes/installer -->
+                <dict>
+                    <key>kind</key>
+                    <string>full-size-image</string>
+                    <key>url</key>
+                    <string>https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/96/df/54/96df548f-62ae-c300-daad-083b51650616/Placeholder.mill/512x512Icon.ApSiOS01-75.png</string>
+                </dict>
+            </array>
+            <key>metadata</key>
+            <dict>
+                <!-- Must match CFBundleIdentifier in your app's Info.plist -->
+                <key>bundle-identifier</key>
+                <string>com.instructure.icanvas</string>
+                <!-- Must match CFBundleVersion in your app's Info.plist -->
+                <key>bundle-version</key>
+                <string>2.9.0</string>
+                <key>kind</key>
+                <string>software</string>
+                <!-- App name displayed in the installation prompt -->
+                <key>title</key>
+                <string>Canvas Teacher</string>
+            </dict>
+        </dict>
+    </array>
+</dict>
+</plist>
